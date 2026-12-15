@@ -1,0 +1,223 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Join the FUSTECHHub Waitlist</title>
+  <meta name="description" content="Be among the first to experience FUSTECHHub, the independent student platform for the FUSTECH community.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="js/tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;family=Red+Hat+Text:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-sky-tint selection:text-light-primary">
+
+  <!-- Standalone Mobile Pre-Launch Waitlist Page (No App Header, Sidebar, Bottom Nav, or Footer) -->
+  <div class="relative min-h-screen flex flex-col justify-center overflow-hidden bg-gradient-to-b from-light-surface via-sky-tint/40 to-light-surface" >
+
+    <!-- Subtle Decorative Background Shapes -->
+    <div aria-hidden="true" class="pointer-events-none absolute -top-24 -right-20 w-72 h-72 rounded-full bg-sky-tint/90 blur-2xl"></div>
+    <div aria-hidden="true" class="pointer-events-none absolute -bottom-24 -left-20 w-64 h-64 rounded-full bg-light-secondary-container/45 blur-2xl"></div>
+
+    <main class="relative z-10 w-full px-5 py-10 flex flex-col gap-8">
+
+      <!-- 1. FUSTECHHub Branding & Hero Introduction -->
+      <section class="flex flex-col items-start gap-4">
+        <!-- Prominent FUSTECHHub Logo -->
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-electric-blue flex items-center justify-center shadow-md shadow-electric-blue/25 shrink-0">
+            <span class="material-symbols-outlined text-[22px] text-light-on-primary" aria-hidden="true">hub</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-headline-sm text-light-primary tracking-tight leading-none">FUSTECHHub</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant uppercase mt-0.5">Independent Student Platform</span>
+          </div>
+        </div>
+
+        <!-- Status Label -->
+        <div class="inline-flex items-center gap-2 rounded-full bg-sky-tint border border-light-secondary-container px-3 py-1">
+          <span class="w-2 h-2 rounded-full bg-electric-blue"></span>
+          <span class="font-label text-label-sm text-light-secondary tracking-widest uppercase">COMING SOON</span>
+        </div>
+
+        <!-- Main Heading & Supporting Copy -->
+        <div class="flex flex-col gap-2.5">
+          <h1 class="font-display text-display-lg-mobile text-light-primary text-balance">
+            Your Campus Experience Starts Here.
+          </h1>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            Be among the first to experience FUSTECHHub — a platform designed to help you connect with fellow students, discover campus opportunities and stay informed.
+          </p>
+        </div>
+      </section>
+
+      <!-- 2. Waitlist Registration Form & 3. Small Reassurance Message -->
+      <section class="w-full flex flex-col gap-3">
+        <div class="w-full rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant/80 shadow-lg shadow-navy-deep/10 p-5">
+
+          <!-- Registration Form State -->
+          <div id="waitlist-form-state" class="flex flex-col gap-5">
+            <div class="flex flex-col gap-1">
+              <h2 class="font-headline text-headline-sm text-light-primary">Join the early access list</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Reserve your spot ahead of the official launch.</p>
+            </div>
+
+            <form id="waitlist-form" action="https://formspree.io/f/xzeggjqa" method="POST" class="flex flex-col gap-4" novalidate>
+              <!-- Honeypot (spam protection) -->
+              <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
+              <!-- 1. Full Name -->
+              <div class="flex flex-col gap-1.5">
+                <label for="full-name" class="font-label text-label-lg text-light-primary">
+                  Full Name <span class="text-electric-blue" aria-hidden="true">*</span>
+                </label>
+                <div class="relative">
+                  <span class="material-symbols-outlined text-[19px] text-light-outline absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">person</span>
+                  <input id="full-name" name="full_name" type="text" required placeholder="Enter your full name." class="w-full rounded-xl bg-light-surface-container-low border border-light-outline-variant pl-10 pr-4 py-3 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:bg-light-surface-container-lowest focus:border-electric-blue focus:ring-2 focus:ring-electric-blue/20 transition-colors duration-state-change">
+                </div>
+              </div>
+
+              <!-- 2. Email Address -->
+              <div class="flex flex-col gap-1.5">
+                <label for="email-address" class="font-label text-label-lg text-light-primary">
+                  Email Address <span class="text-electric-blue" aria-hidden="true">*</span>
+                </label>
+                <div class="relative">
+                  <span class="material-symbols-outlined text-[19px] text-light-outline absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">mail</span>
+                  <input id="email-address" name="email" type="email" required placeholder="Enter your email address." class="w-full rounded-xl bg-light-surface-container-low border border-light-outline-variant pl-10 pr-4 py-3 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:bg-light-surface-container-lowest focus:border-electric-blue focus:ring-2 focus:ring-electric-blue/20 transition-colors duration-state-change">
+                </div>
+              </div>
+
+              <!-- 3. Admission Status -->
+              <fieldset class="flex flex-col gap-2">
+                <legend class="font-label text-label-lg text-light-primary mb-1">
+                  Admission Status <span class="text-electric-blue" aria-hidden="true">*</span>
+                </legend>
+                <div class="grid grid-cols-2 gap-2.5">
+                  <!-- Option: Admitted -->
+                  <label class="status-option cursor-pointer relative flex items-center justify-between gap-2 rounded-xl border-2 border-electric-blue bg-sky-tint/70 px-3 py-3 transition-colors duration-state-change">
+                    <input type="radio" name="admission_status" value="Admitted" checked required class="sr-only">
+                    <div class="flex items-center gap-2">
+                      <span class="material-symbols-outlined text-[18px] text-electric-blue status-icon" aria-hidden="true">verified</span>
+                      <span class="font-label text-label-md text-light-primary">Admitted</span>
+                    </div>
+                    <span class="status-check w-4 h-4 rounded-full bg-electric-blue text-light-on-primary flex items-center justify-center shrink-0">
+                      <span class="material-symbols-outlined text-[12px]" aria-hidden="true">check</span>
+                    </span>
+                  </label>
+
+                  <!-- Option: Not Admitted -->
+                  <label class="status-option cursor-pointer relative flex items-center justify-between gap-2 rounded-xl border border-light-outline-variant bg-light-surface-container-lowest px-3 py-3 transition-colors duration-state-change">
+                    <input type="radio" name="admission_status" value="Not Admitted" required class="sr-only">
+                    <div class="flex items-center gap-2">
+                      <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant status-icon" aria-hidden="true">schedule</span>
+                      <span class="font-label text-label-md text-light-on-surface">Not Admitted</span>
+                    </div>
+                    <span class="status-check w-4 h-4 rounded-full border-2 border-light-outline-variant bg-light-surface-container-lowest flex items-center justify-center shrink-0">
+                      <span class="material-symbols-outlined text-[12px] hidden" aria-hidden="true">check</span>
+                    </span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <!-- Error message -->
+              <p id="form-error" role="alert" class="hidden rounded-xl bg-light-error-container text-light-on-error-container font-body text-body-sm px-3.5 py-2.5"></p>
+
+              <!-- Submit Button -->
+              <button id="submit-btn" type="submit" class="w-full disabled:opacity-70 disabled:cursor-not-allowed rounded-xl bg-electric-blue hover:bg-electric-blue-hover active:scale-[0.99] text-light-on-primary font-label text-title-md py-3.5 px-5 shadow-md shadow-electric-blue/25 flex items-center justify-center gap-2 transition-all duration-state-change">
+                <span id="submit-label">Join the Waitlist</span>
+                <span class="material-symbols-outlined text-[19px]" aria-hidden="true">arrow_forward</span>
+              </button>
+            </form>
+          </div>
+
+        </div>
+
+        <!-- 3. Small Reassurance Message -->
+        <p class="font-body text-body-sm text-light-on-surface-variant text-center flex items-start justify-center gap-1.5 px-2">
+          <span class="material-symbols-outlined text-[15px] text-light-secondary shrink-0 mt-0.5" aria-hidden="true">lock</span>
+          <span>No spam. Just important updates about the FUSTECHHub launch.</span>
+        </p>
+      </section>
+
+      <!-- 4. FAQ Accordion Section -->
+      <section aria-labelledby="faq-heading-mobile" class="w-full flex flex-col gap-4 pt-2">
+        <div class="flex flex-col gap-1">
+          <h2 id="faq-heading-mobile" class="font-headline text-headline-sm text-light-primary">Frequently Asked Questions</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant">Everything you need to know before we launch.</p>
+        </div>
+
+        <div class="flex flex-col gap-2.5">
+          <!-- FAQ 1 -->
+          <div class="faq-item rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant/80 overflow-hidden">
+            <button type="button" aria-expanded="true" class="faq-trigger w-full px-4 py-3.5 flex items-center justify-between gap-3 text-left">
+              <span class="font-headline text-title-md text-light-primary">1. What is FUSTECHHub?</span>
+              <span class="faq-chevron material-symbols-outlined text-[20px] text-light-on-surface-variant shrink-0 rotate-180 transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+            </button>
+            <div class="faq-panel px-4 pb-4">
+              <p class="font-body text-body-sm text-light-on-surface-variant leading-relaxed">
+                FUSTECHHub is an independent student-focused digital platform designed to help FUSTECH students connect with fellow students, discover accommodation, access campus updates and enjoy useful student services.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="faq-item rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant/80 overflow-hidden">
+            <button type="button" aria-expanded="false" class="faq-trigger w-full px-4 py-3.5 flex items-center justify-between gap-3 text-left">
+              <span class="font-headline text-title-md text-light-primary">2. Is FUSTECHHub officially affiliated with FUSTECH?</span>
+              <span class="faq-chevron material-symbols-outlined text-[20px] text-light-on-surface-variant shrink-0 transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+            </button>
+            <div class="faq-panel hidden px-4 pb-4">
+              <p class="font-body text-body-sm text-light-on-surface-variant leading-relaxed">
+                No. FUSTECHHub is an independently developed platform. It is not owned, operated, managed or officially endorsed by the Federal University of Science and Technology, Epe (FUSTECH).
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="faq-item rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant/80 overflow-hidden">
+            <button type="button" aria-expanded="false" class="faq-trigger w-full px-4 py-3.5 flex items-center justify-between gap-3 text-left">
+              <span class="font-headline text-title-md text-light-primary">3. Who can join FUSTECHHub?</span>
+              <span class="faq-chevron material-symbols-outlined text-[20px] text-light-on-surface-variant shrink-0 transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+            </button>
+            <div class="faq-panel hidden px-4 pb-4">
+              <p class="font-body text-body-sm text-light-on-surface-variant leading-relaxed">
+                FUSTECHHub is primarily designed for FUSTECH students and prospective students. The platform also provides selected services relevant to the surrounding student community.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="faq-item rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant/80 overflow-hidden">
+            <button type="button" aria-expanded="false" class="faq-trigger w-full px-4 py-3.5 flex items-center justify-between gap-3 text-left">
+              <span class="font-headline text-title-md text-light-primary">4. When will FUSTECHHub launch?</span>
+              <span class="faq-chevron material-symbols-outlined text-[20px] text-light-on-surface-variant shrink-0 transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+            </button>
+            <div class="faq-panel hidden px-4 pb-4">
+              <p class="font-body text-body-sm text-light-on-surface-variant leading-relaxed">
+                FUSTECHHub is currently preparing for launch. Join the waitlist to receive important updates and announcements as we get closer to the launch.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Minimal Closing Area with FUSTECHHub Branding -->
+      <div class="w-full pt-5 border-t border-light-outline-variant/60 flex flex-col items-center text-center gap-2">
+        <div class="flex items-center gap-2">
+          <div class="w-7 h-7 rounded-lg bg-electric-blue flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[16px] text-light-on-primary" aria-hidden="true">hub</span>
+          </div>
+          <span class="font-headline text-title-md text-light-primary">FUSTECHHub</span>
+        </div>
+        <p class="font-body text-body-sm text-light-on-surface-variant">
+          Independent student platform for the FUSTECH community.
+        </p>
+      </div>
+
+    </main>
+  </div>
+
+  
+
+
+  <script src="js/main.js"></script>
+</body></html>

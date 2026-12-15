@@ -1,0 +1,67 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>You&#39;re on the List — FUSTECHHub Waitlist</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="js/tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;family=Red+Hat+Text:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-sky-tint selection:text-light-primary">
+
+  <!-- Standalone Pre-Launch Waitlist Confirmation State (Mobile) -->
+  <div class="relative min-h-screen flex flex-col justify-center overflow-hidden bg-gradient-to-b from-light-surface via-sky-tint/40 to-light-surface" >
+
+    <!-- Subtle Decorative Background Shapes -->
+    <div aria-hidden="true" class="pointer-events-none absolute -top-24 -right-20 w-72 h-72 rounded-full bg-sky-tint/90 blur-2xl"></div>
+    <div aria-hidden="true" class="pointer-events-none absolute -bottom-24 -left-20 w-64 h-64 rounded-full bg-light-secondary-container/45 blur-2xl"></div>
+
+    <main class="relative z-10 w-full px-5 py-8 flex flex-col items-center gap-6">
+      <!-- FUSTECHHub Logo -->
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-electric-blue flex items-center justify-center shadow-md shadow-electric-blue/25">
+          <span class="material-symbols-outlined text-[22px] text-light-on-primary" aria-hidden="true">hub</span>
+        </div>
+        <span class="font-headline text-headline-sm text-light-primary tracking-tight">FUSTECHHub</span>
+      </div>
+
+      <!-- Confirmation Card -->
+      <section class="w-full rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant/80 shadow-lg shadow-navy-deep/10 p-6 flex flex-col items-center text-center gap-5">
+        <div class="w-14 h-14 rounded-full bg-success/10 border border-success/25 text-success flex items-center justify-center">
+          <span class="material-symbols-outlined text-[30px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <div class="inline-flex items-center gap-2 rounded-full bg-sky-tint border border-light-secondary-container px-3 py-1 mx-auto">
+            <span class="font-label text-label-sm text-light-secondary tracking-widest uppercase">COMING SOON</span>
+          </div>
+          <h1 class="font-headline text-headline-lg-mobile text-light-primary text-balance">You&#39;re on the list!</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            Thanks for your interest in FUSTECHHub. We&#39;ll keep you updated as we get closer to launch.
+          </p>
+        </div>
+
+        <div class="w-full rounded-xl bg-light-surface-container-low border border-light-outline-variant/70 px-3.5 py-3 flex items-center justify-between gap-2 text-left">
+          <div class="flex flex-col min-w-0">
+            <span class="font-label text-label-sm text-light-on-surface-variant uppercase">Confirmation Sent To</span>
+            <span id="confirmed-email" class="font-label text-label-md text-light-primary truncate">student@example.com</span>
+          </div>
+          <span id="confirmed-status" class="inline-flex items-center rounded-full bg-sky-tint text-light-secondary px-2.5 py-1 font-label text-label-sm shrink-0">Admitted</span>
+        </div>
+
+        <p class="font-body text-body-sm text-light-on-surface-variant">
+          No spam. Just important updates about the FUSTECHHub launch.
+        </p>
+
+        <a href="index.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-electric-blue hover:text-electric-blue-hover transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+          <span>Back to waitlist page</span>
+        </a>
+      </section>
+    </main>
+  </div>
+
+
+  <script src="js/confirmation.js"></script>
+</body></html>
